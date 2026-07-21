@@ -1,0 +1,6 @@
+{
+  "name": "CANARY POINT OS by Apex Sync Intelligence",
+  "description": "The Intelligent Operating System for Modern Enterprises.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
